@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Empresa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Encabezado y navegación -->
+  <header>
+    <h1>Mi Empresa</h1>
+    <nav>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#blog">Blog</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Sección: Inicio -->
+  <section id="inicio">
+    <h2>Bienvenido a Mi Empresa</h2>
+    <p>Ofrecemos soluciones profesionales para tu negocio.</p>
+  </section>
+
+  <!-- Sección: Nosotros -->
+  <section id="nosotros">
+    <h2>Sobre Nosotros</h2>
+    <p>Somos una empresa comprometida con la calidad y la innovación.</p>
+  </section>
+
+  <!-- Sección: Servicios -->
+  <section id="servicios">
+    <h2>Nuestros Servicios</h2>
+    <ul>
+      <li>Consultoría empresarial</li>
+      <li>Desarrollo web</li>
+      <li>Marketing digital</li>
+    </ul>
+  </section>
+
+  <!-- Sección: Galería -->
+  <section id="galeria">
+    <h2>Galería</h2>
+    <div class="galeria">
+      <img src="images/imagen1.jpg" alt="Imagen 1">
+      <img src="images/imagen2.jpg" alt="Imagen 2">
+      <img src="images/imagen3.jpg" alt="Imagen 3">
+    </div>
+  </section>
+
+  <!-- Sección: Blog -->
+  <section id="blog">
+    <h2>Últimas Publicaciones</h2>
+    <ul>
+      <li><a href="blog/post1.html">Título del blog 1</a></li>
+      <li><a href="blog/post2.html">Título del blog 2</a></li>
+    </ul>
+  </section>
+
+  <!-- Sección: Contacto -->
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <form id="formulario-contacto">
+      <label for="nombre">Nombre:</label>
+      <input type="text" id="nombre" name="nombre" required>
+
+      <label for="email">Correo electrónico:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="mensaje">Mensaje:</label>
+      <textarea id="mensaje" name="mensaje" required></textarea>
+
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <!-- Footer con redes sociales -->
+  <footer>
+    <p>Síguenos en redes sociales:</p>
+    <a href="https://facebook.com" target="_blank">Facebook</a> |
+    <a href="https://twitter.com" target="_blank">Twitter</a> |
+    <a href="https://instagram.com" target="_blank">Instagram</a>
+    <p>&copy; 2025 Mi Empresa</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
